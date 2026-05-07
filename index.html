@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warden.store</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #050505;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    .background {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at top, rgba(255,0,0,0.25), transparent 50%),
+                  radial-gradient(circle at bottom, rgba(120,0,0,0.25), transparent 50%),
+                  #050505;
+      z-index: -1;
+    }
+
+    header {
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      background: rgba(0,0,0,0.5);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #ff1a1a;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff1a1a;
+    }
+
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .hero-content {
+      max-width: 900px;
+    }
+
+    .hero h1 {
+      font-size: 72px;
+      color: #ff1a1a;
+      margin-bottom: 20px;
+      text-shadow: 0 0 20px rgba(255,0,0,0.5);
+    }
+
+    .hero p {
+      font-size: 22px;
+      color: #d0d0d0;
+      margin-bottom: 35px;
+      line-height: 1.6;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 15px 35px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      font-size: 18px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ff0000, #8b0000);
+      color: white;
+      box-shadow: 0 0 20px rgba(255,0,0,0.4);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 30px rgba(255,0,0,0.6);
+    }
+
+    .btn-secondary {
+      border: 2px solid #ff1a1a;
+      color: white;
+      background: transparent;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,0,0,0.15);
+    }
+
+    .products {
+      padding: 100px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 42px;
+      margin-bottom: 60px;
+      color: #ff1a1a;
+    }
+
+    .product-card {
+      max-width: 750px;
+      margin: auto;
+      background: rgba(15,15,15,0.9);
+      border: 1px solid rgba(255,0,0,0.2);
+      border-radius: 24px;
+      padding: 40px;
+      text-align: center;
+      box-shadow: 0 0 40px rgba(255,0,0,0.12);
+      transition: 0.3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 60px rgba(255,0,0,0.25);
+    }
+
+    .product-card h3 {
+      font-size: 36px;
+      margin-bottom: 15px;
+      color: #ff1a1a;
+    }
+
+    .product-card .price {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: white;
+    }
+
+    .product-card p {
+      color: #c9c9c9;
+      font-size: 18px;
+      line-height: 1.7;
+      margin-bottom: 35px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      color: #888;
+      background: rgba(0,0,0,0.5);
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 48px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+
+      .product-card {
+        padding: 25px;
+      }
+
+      .product-card h3 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="background"></div>
+
+  <header>
+    <div class="logo">Warden.store</div>
+    <nav>
+      <a href="#products">Товары</a>
+      <a href="https://discord.com/invite/8NPsJpRZNG" target="_blank">Discord</a>
+      <a href="https://drive.google.com/drive/folders/1wCV0XXH8exkSCx9Vwb2O_F-q3JX9bxYF?usp=sharing" target="_blank">Скачать</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Warden.store</h1>
+      <p>
+        Лучший External для Roblox.<br>
+        Мощный, быстрый и полностью бесплатный.
+      </p>
+
+      <div class="buttons">
+        <a class="btn btn-primary" href="https://drive.google.com/drive/folders/1wCV0XXH8exkSCx9Vwb2O_F-q3JX9bxYF?usp=sharing" target="_blank">
+          Скачать Warden.wtf
+        </a>
+
+        <a class="btn btn-secondary" href="https://discord.com/invite/8NPsJpRZNG" target="_blank">
+          Наш Discord
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <h2 class="section-title">Товары</h2>
+
+    <div class="product-card">
+      <h3>Warden.wtf</h3>
+      <div class="price">Free</div>
+
+      <p>
+        Warden.wtf — лучший External для Roblox.
+        Стабильная работа, красивый интерфейс и высокая производительность.
+      </p>
+
+      <div class="buttons">
+        <a class="btn btn-primary" href="https://drive.google.com/drive/folders/1wCV0XXH8exkSCx9Vwb2O_F-q3JX9bxYF?usp=sharing" target="_blank">
+          Скачать
+        </a>
+
+        <a class="btn btn-secondary" href="https://discord.com/invite/8NPsJpRZNG" target="_blank">
+          Discord
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Warden.store — All Rights Reserved
+  </footer>
+</body>
+</html>
